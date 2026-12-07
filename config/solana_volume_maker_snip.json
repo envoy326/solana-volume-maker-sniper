@@ -1,0 +1,7 @@
+{
+  "package": "solana-volume-maker-sniper",
+  "target": "Solana DexScreener Trending Volume & Maker-Count Booster Bot",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "3fdad7"
+}
